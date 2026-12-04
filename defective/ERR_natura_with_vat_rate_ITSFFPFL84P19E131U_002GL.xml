@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>SFFPFL84P19E131U</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>002GL</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>46879010968</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>SFFPFL84P19E131U</CodiceFiscale>
+        <Anagrafica>
+          <Nome>Panfilo</Nome>
+          <Cognome>Saffi</Cognome>
+        </Anagrafica>
+        <RegimeFiscale>RF19</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Piazza Alessandro Volta</Indirizzo>
+        <NumeroCivico>137</NumeroCivico>
+        <CAP>26100</CAP>
+        <Comune>Cremona</Comune>
+        <Provincia>CR</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <CodiceFiscale>FBRSNO71R53E224C</CodiceFiscale>
+        <Anagrafica>
+          <Nome>Sonia</Nome>
+          <Cognome>Fabrizi</Cognome>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Massimo Basso</Indirizzo>
+        <NumeroCivico>215</NumeroCivico>
+        <CAP>51018</CAP>
+        <Comune>Pieve a Nievole</Comune>
+        <Provincia>PT</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-04-16</Data>
+        <Numero>10/2026</Numero>
+        <DatiBollo>
+          <BolloVirtuale>SI</BolloVirtuale>
+          <ImportoBollo>2.00</ImportoBollo>
+        </DatiBollo>
+        <ImportoTotaleDocumento>3370.00</ImportoTotaleDocumento>
+        <Causale>Il compenso non è soggetto a ritenute d'acconto ai sensi della legge 190/2014 art. 1 comma 67</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Analisi dei requisiti progetto presenze - nero</Descrizione>
+        <Quantita>2.00</Quantita>
+        <UnitaMisura>GG</UnitaMisura>
+        <PrezzoUnitario>585.00</PrezzoUnitario>
+        <PrezzoTotale>1170.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Formazione personale su Atlante - rosso</Descrizione>
+        <Quantita>27.50</Quantita>
+        <UnitaMisura>ORE</UnitaMisura>
+        <PrezzoUnitario>80.00</PrezzoUnitario>
+        <PrezzoTotale>2200.00</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+        <ImponibileImporto>3370.00</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <RiferimentoNormativo>Operazione effettuata ai sensi dell'art. 1, commi da 54 a 89, della Legge n. 190/2014 così come modi</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-16</DataScadenzaPagamento>
+        <ImportoPagamento>3370.00</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

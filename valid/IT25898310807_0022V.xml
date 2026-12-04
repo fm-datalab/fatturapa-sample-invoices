@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>25898310807</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0022V</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>RYJ15WH</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>25898310807</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Trebbi Infissi S.r.l.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Viale Martiri della Libertà</Indirizzo>
+        <NumeroCivico>184</NumeroCivico>
+        <CAP>70020</CAP>
+        <Comune>Cassano delle Murge</Comune>
+        <Provincia>BA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>38844240374</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Nugnes &amp; Grimani S.a.s.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via dei Mestieri</Indirizzo>
+        <NumeroCivico>67</NumeroCivico>
+        <CAP>31050</CAP>
+        <Comune>Ponzano Veneto</Comune>
+        <Provincia>TV</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-12-16</Data>
+        <Numero>30/2026</Numero>
+        <ImportoTotaleDocumento>1795.79</ImportoTotaleDocumento>
+        <Causale>Lavori in subappalto - cantiere di Fiumicino</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>90.270.58</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Noleggio ponteggio anno 2026</Descrizione>
+        <Quantita>172.27</Quantita>
+        <UnitaMisura>MQ</UnitaMisura>
+        <PrezzoUnitario>7.78</PrezzoUnitario>
+        <PrezzoTotale>1340.26</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N6.3</Natura>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>21.669.17</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Smaltimento macerie in discarica autorizzata - consegna del 16/08</Descrizione>
+        <Quantita>6.17</Quantita>
+        <UnitaMisura>TN</UnitaMisura>
+        <PrezzoUnitario>73.83</PrezzoUnitario>
+        <PrezzoTotale>455.53</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N6.3</Natura>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N6.3</Natura>
+        <ImponibileImporto>1795.79</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <RiferimentoNormativo>Inversione contabile - art. 17, comma 6, lett. a), DPR 633/72</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2027-03-16</DataScadenzaPagamento>
+        <ImportoPagamento>1795.79</ImportoPagamento>
+        <IBAN>IT94T0569621854914524410646</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

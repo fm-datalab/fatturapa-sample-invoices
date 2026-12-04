@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>PCLMLD81H61C707D</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>002I3</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>QNM5Y1T</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>75721620385</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Granatelli &amp; Tarantini S.a.s.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Largo XXV Aprile</Indirizzo>
+        <NumeroCivico>52</NumeroCivico>
+        <CAP>98151</CAP>
+        <Comune>Messina</Comune>
+        <Provincia>ME</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>28121650122</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Impianti Acquaro S.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Dante Alighieri</Indirizzo>
+        <NumeroCivico>100</NumeroCivico>
+        <CAP>89832</CAP>
+        <Comune>Acquaro</Comune>
+        <Provincia>VV</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-09-13</Data>
+        <Numero>20</Numero>
+        <ImportoTotaleDocumento>8.76</ImportoTotaleDocumento>
+        <Causale>Lavori in subappalto - cantiere di Labico</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>NW-5553-U</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Cemento HP sacco 25 kg</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>8.76</PrezzoUnitario>
+        <PrezzoTotale>8.76</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N6.3</Natura>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N6.3</Natura>
+        <ImponibileImporto>8.76</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <RiferimentoNormativo>Reverse charge art. 17 c. 6 lett. a) DPR 633/1972 - subappalto settore edile</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-11-12</DataScadenzaPagamento>
+        <ImportoPagamento>8.76</ImportoPagamento>
+        <IBAN>IT30S0301528177603997246376</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

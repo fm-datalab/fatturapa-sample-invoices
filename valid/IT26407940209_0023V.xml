@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>26407940209</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0023V</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>S4DOE0B</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>26407940209</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Consulting Acireale S.r.l.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Aldo Moro</Indirizzo>
+        <NumeroCivico>98</NumeroCivico>
+        <CAP>95024</CAP>
+        <Comune>Acireale</Comune>
+        <Provincia>CT</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>38165690447</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Cainero &amp; Renault S.p.A.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Piazza Giacomo Leopardi</Indirizzo>
+        <NumeroCivico>45</NumeroCivico>
+        <CAP>04018</CAP>
+        <Comune>Sezze</Comune>
+        <Provincia>LT</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-04-26</Data>
+        <Numero>27</Numero>
+        <ImportoTotaleDocumento>6857.14</ImportoTotaleDocumento>
+        <Causale>Scissione dei pagamenti - art. 17-ter DPR 633/72</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Vigilanza notturna anno 2026</Descrizione>
+        <Quantita>55.50</Quantita>
+        <UnitaMisura>ORE</UnitaMisura>
+        <PrezzoUnitario>24.50</PrezzoUnitario>
+        <PrezzoTotale>1359.75</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Servizio di pulizia uffici periodo feb-apr 2026 - lotto F96406</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1984.50</PrezzoUnitario>
+        <PrezzoTotale>1984.50</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Manutenzione ordinaria impianto di climatizzazione Sezze (rif. offerta n. 659/A)</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>368.62</PrezzoUnitario>
+        <PrezzoTotale>368.62</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <Descrizione>Servizio di pulizia uffici periodo mar-mag 2026</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>1640.00</PrezzoUnitario>
+        <PrezzoTotale>1640.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <Descrizione>Facchinaggio e movimentazione merci - consegna del 13/09</Descrizione>
+        <Quantita>9.00</Quantita>
+        <UnitaMisura>ORE</UnitaMisura>
+        <PrezzoUnitario>25.00</PrezzoUnitario>
+        <PrezzoTotale>225.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>6</NumeroLinea>
+        <Descrizione>Gestione paghe e contributi - 40 dipendenti - anno 2026</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>42.74</PrezzoUnitario>
+        <PrezzoTotale>42.74</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>5620.61</ImponibileImporto>
+        <Imposta>1236.53</Imposta>
+        <EsigibilitaIVA>S</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-05-31</DataScadenzaPagamento>
+        <ImportoPagamento>5620.61</ImportoPagamento>
+        <IBAN>IT96V0301574479674521980334</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

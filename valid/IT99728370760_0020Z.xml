@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>99728370760</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>0020Z</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+      <PECDestinatario>malipieroservizisr@pec.aruba.it</PECDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>99728370760</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Marconi &amp; Migliaccio S.n.c.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Corso Enrico Fermi</Indirizzo>
+        <NumeroCivico>34</NumeroCivico>
+        <CAP>83040</CAP>
+        <Comune>Caposele</Comune>
+        <Provincia>AV</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>61839870799</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Malipiero Servizi S.p.A.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Vicolo Giuseppe Mazzini</Indirizzo>
+        <NumeroCivico>153</NumeroCivico>
+        <CAP>10040</CAP>
+        <Comune>Cumiana</Comune>
+        <Provincia>TO</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-06-16</Data>
+        <Numero>21/2026</Numero>
+        <ImportoTotaleDocumento>1887.84</ImportoTotaleDocumento>
+        <Causale>Scissione dei pagamenti - art. 17-ter DPR 633/72</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>Supplemento carburante - lotto X57438</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>129.97</PrezzoUnitario>
+        <PrezzoTotale>129.97</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <Descrizione>Supplemento carburante - lotto U46724</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>97.34</PrezzoUnitario>
+        <PrezzoTotale>97.34</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <Descrizione>Trasporto merci Napoli - Genova (rif. offerta n. 473/26)</Descrizione>
+        <Quantita>5.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>264.02</PrezzoUnitario>
+        <PrezzoTotale>1320.10</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>1547.41</ImponibileImporto>
+        <Imposta>340.43</Imposta>
+        <EsigibilitaIVA>S</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP01</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-07-16</DataScadenzaPagamento>
+        <ImportoPagamento>515.80</ImportoPagamento>
+        <IstitutoFinanziario>Monte dei Paschi di Siena</IstitutoFinanziario>
+        <IBAN>IT44E0103086628360161055008</IBAN>
+      </DettaglioPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-08-15</DataScadenzaPagamento>
+        <ImportoPagamento>515.80</ImportoPagamento>
+        <IstitutoFinanziario>Monte dei Paschi di Siena</IstitutoFinanziario>
+        <IBAN>IT44E0103086628360161055008</IBAN>
+      </DettaglioPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-09-14</DataScadenzaPagamento>
+        <ImportoPagamento>515.81</ImportoPagamento>
+        <IstitutoFinanziario>Monte dei Paschi di Siena</IstitutoFinanziario>
+        <IBAN>IT44E0103086628360161055008</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

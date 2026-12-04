@@ -1,0 +1,50 @@
+file,valid,scenario,documentType,number,date,supplier,taxRegime,customer,lines,vatRates,total,amountDue,withholdingTax,stampDuty,defect,expectedErrorCode,defectDescription
+valid/ITTRNVEA96M50C352V_0026P.xml,True,ordinary_b2b,TD01,23/D,2026-03-07,KN Spedizioni S.r.l.,RF01,Pulizie Zanè S.r.l.,1,22,56.07,56.07,,False,,,
+valid/ITPCLMLD81H61C707D_00253.xml,True,ordinary_b2b,TD01,27/2026,2026-12-16,Cantieri Viterbo S.r.l.,RF01,XXE Ingrosso S.r.l.,2,22,787.12,787.12,,False,,,
+valid/ITPCLMLD81H61C707D_002EA.xml,True,ordinary_b2b,TD01,1/2026,2026-04-23,ZZR Store S.r.l.,RF01,RP Spedizioni S.p.A.,1,22,120.78,120.78,,False,,,
+valid/ITPCLMLD81H61C707D_002AV.xml,True,ordinary_b2b,TD01,FT-2026-0005,2026-05-05,Sistemi Tivoli S.r.l.s.,RF01,Ungaretti & Ciani S.a.s.,3,22,12441.44,12441.44,,False,,,
+valid/ITPCLMLD81H61C707D_0027Y.xml,True,professional_withholding,TD01,43,2026-08-27,Paride Maglio,RF01,Malipiero Servizi S.p.A.,1,22,10351.50,8654.53,1696.97,False,,,
+valid/ITMRCBRC51C48A662P_002HW.xml,True,professional_withholding,TD01,29,2026-06-27,Beatrice Mercadante,RF01,Costruzioni Micca di Venancio Micca & C. S.a.s.,1,22,902.79,754.79,148.00,False,,,
+valid/ITTRNVEA96M50C352V_002B9.xml,True,professional_withholding,TD01,34,2026-06-03,Annunziata Fracci,RF01,AN Cargo S.p.A.,2,0/N1|22,1353.56,1137.24,216.32,False,,,
+valid/ITTRNVEA96M50C352V_002C3.xml,True,professional_withholding,TD01,12/2026,2026-10-31,Sergius Cociarelli,RF01,Ristrutturazioni Vecellio di Gabriele Vecellio & C. S.a.s.,4,0/N1|22,6248.95,5249.43,999.52,False,,,
+valid/ITSCRRMN02S61I462P_002CM.xml,True,forfettario,TD01,29,2026-03-17,Romina Scarponi,RF19,ORN Costruzioni S.r.l.,1,0/N2.2,683.68,683.68,,True,,,
+valid/ITGLLCLN90B54D488T_002K1.xml,True,forfettario,TD01,3,2026-02-06,Carolina Gullotta,RF19,Edoardo Ferragni,1,0/N2.2,1239.50,1239.50,,True,,,
+valid/ITRSSVTI79L27D705H_0028Y.xml,True,forfettario,TD01,9,2026-05-17,Vito Rossellini,RF19,Barese Web S.r.l.,1,0/N2.2,2105.97,2105.97,,True,,,
+valid/ITTRBDMA64R11C294B_002L7.xml,True,forfettario,TD01,1/2026,2026-04-20,Adamo Tirabassi,RF19,Jolanda Marrone,1,0/N2.2,1578.28,1578.28,,True,,,
+valid/IT18603200835_002B1.xml,True,deferred_ddt,TD24,23,2026-11-13,THV Trading S.r.l.,RF01,Interiano Sistemi S.r.l.s.,4,22,773.44,773.44,,False,,,
+valid/IT76388690109_00280.xml,True,deferred_ddt,TD24,FT-2026-0021,2026-01-07,Meccanica Milano S.r.l.,RF01,Forniture Rossellini di Viridiana Rossellini & C. S.n.c.,6,22,26587.46,26587.46,,False,,,
+valid/ITDSERTR01M06L057V_002GO.xml,True,deferred_ddt,TD24,FT-2026-0038,2026-12-02,Gastronomia Arpaia S.r.l.s.,RF01,Tartaglia Giannuzzi Catering S.r.l.,9,10|22|4,5184.35,5184.35,,False,,,
+valid/IT48312320921_002MV.xml,True,deferred_ddt,TD24,FT-2026-0014,2026-11-10,Bertolucci & Trapani S.n.c.,RF01,Cloud Maddaloni Soc. Coop.,10,22,3882.19,3882.19,,False,,,
+valid/IT26524910267_002C0.xml,True,reverse_charge_construction,TD01,14,2026-10-21,Ristrutturazioni Giugliano in Campania S.r.l.,RF01,VUZ Impianti S.r.l.s.,6,0/N6.3,16981.65,16981.65,,False,,,
+valid/ITPCLMLD81H61C707D_002I3.xml,True,reverse_charge_construction,TD01,20,2026-09-13,Granatelli & Tarantini S.a.s.,RF01,Impianti Acquaro S.r.l.,1,0/N6.3,8.76,8.76,,False,,,
+valid/IT25898310807_0022V.xml,True,reverse_charge_construction,TD01,30/2026,2026-12-16,Trebbi Infissi S.r.l.,RF01,Nugnes & Grimani S.a.s.,2,0/N6.3,1795.79,1795.79,,False,,,
+valid/IT30490740104_002E7.xml,True,reverse_charge_construction,TD01,10/A,2026-06-28,Borsiere Costruzioni S.r.l.,RF01,Fabbri Impianti S.r.l.s.,1,0/N6.3,18440.00,18440.00,,False,,,
+valid/ITPCLMLD81H61C707D_0026C.xml,True,credit_note,TD04,FT-2026-0003,2026-09-18,SX Costruzioni S.r.l.,RF01,Ristrutturazioni Vecellio di Gabriele Vecellio & C. S.a.s.,2,10,2843.32,2843.32,,False,,,
+valid/IT87916970798_00259.xml,True,credit_note,TD04,30/2026,2026-12-13,Paruta Trasporti S.r.l.,RF01,Foletti Pulizie S.r.l.,3,22,1102.60,1102.60,,False,,,
+valid/ITPCLMLD81H61C707D_002EX.xml,True,credit_note,TD04,7,2026-01-31,Polesel Gastronomia S.r.l.,RF01,Gangemi Tozzo Edil S.r.l.,1,4,12.33,12.33,,False,,,
+valid/ITTRNVEA96M50C352V_00272.xml,True,credit_note,TD04,16/B,2026-11-18,Piane Forniture S.r.l.,RF01,Gabbana Lussu Gastronomia S.r.l.,1,22,1384.90,1384.90,,False,,,
+valid/ITPCLMLD81H61C707D_0028I.xml,True,b2c_private,TD01,FT-2026-0009,2026-01-25,Zeffirelli Catering S.r.l.,RF01,Francesca Tonisto,5,10|22|4,842.87,842.87,,False,,,
+valid/IT55902220742_002EE.xml,True,b2c_private,TD01,FT-2026-0021,2026-12-23,Cannizzaro & Sordi S.a.s.,RF01,Adriana Curci,5,22,3426.33,3426.33,,False,,,
+valid/ITTRNVEA96M50C352V_00288.xml,True,b2c_private,TD01,29/D,2026-10-18,KN Spedizioni S.r.l.,RF01,Amalia Pavanello,5,22,11536.99,11536.99,,False,,,
+valid/IT87168970512_0021O.xml,True,b2c_private,TD01,29/2026,2026-05-22,Ritacca Chigi Ingrosso S.r.l.,RF01,Ronaldo Panatta,5,22,2183.37,2183.37,,False,,,
+valid/ITPCLMLD81H61C707D_0027H.xml,True,eu_services,TD01,6,2026-02-16,NG Web S.r.l.,RF01,Lauwers Technik BV,3,0/N2.1,1595.16,1595.16,,True,,,
+valid/ITDSERTR01M06L057V_002FY.xml,True,eu_services,TD01,FT-2026-0010,2026-06-12,Crisafulli Data S.r.l.s.,RF01,Standaert Systems BV,3,0/N2.1,3373.98,3373.98,,True,,,
+valid/IT99728370760_0022J.xml,True,eu_services,TD01,29/2026,2026-08-30,Marconi & Migliaccio S.n.c.,RF01,Fischer Technik GmbH,2,0/N2.1,4160.00,4160.00,,True,,,
+valid/ITDSERTR01M06L057V_002IR.xml,True,eu_services,TD01,10/2026,2026-01-31,Grassi Pulizie S.r.l.,RF01,Neveu Services SAS,3,0/N2.1,1306.10,1306.10,,True,,,
+valid/ITTRNVEA96M50C352V_002LM.xml,True,split_payment,TD01,FT-2026-0014,2026-07-12,Crisafulli Data S.r.l.s.,RF01,Cantieri Castellaneta S.p.A.,4,22,4800.59,3934.91,,False,,,
+valid/IT99728370760_0020Z.xml,True,split_payment,TD01,21/2026,2026-06-16,Marconi & Migliaccio S.n.c.,RF01,Malipiero Servizi S.p.A.,3,22,1887.84,1547.41,,False,,,
+valid/ITDSERTR01M06L057V_0029T.xml,True,split_payment,TD01,12/2026,2026-08-01,Grassi Pulizie S.r.l.,RF01,RF Pulizie S.p.A.,3,22,1339.78,1098.18,,False,,,
+valid/IT26407940209_0023V.xml,True,split_payment,TD01,27,2026-04-26,Consulting Acireale S.r.l.,RF01,Cainero & Renault S.p.A.,6,22,6857.14,5620.61,,False,,,
+defective/ERR_missing_natura_ITDSERTR01M06L057V_002N1.xml,False,forfettario,TD01,10,2026-05-24,Vito Rossellini,RF19,Marazzi Food S.r.l.s.,3,0/N2.2,6834.51,6834.51,,True,missing_natura,MISSING_NATURA,Line with 0% VAT rate and no Natura code
+defective/ERR_wrong_vat_amount_ITTRNVEA96M50C352V_002D6.xml,False,professional_withholding,TD01,28,2026-03-28,Beatrice Mercadante,RF01,Aloisio Folliero Logistica S.r.l.,3,22,3575.26,2989.15,586.11,False,wrong_vat_amount,WRONG_VAT_AMOUNT,VAT summary Imposta does not match taxable amount x rate
+defective/ERR_wrong_line_total_IT72995840641_002E3.xml,False,deferred_ddt,TD24,FT-2026-0019,2026-03-03,Ristorazione Sinisi di Sole Sinisi & C. S.a.s.,RF01,ON Software S.r.l.,8,10|22|4,10070.07,10070.07,,False,wrong_line_total,WRONG_LINE_TOTAL,PrezzoTotale differs from unit price x quantity
+defective/ERR_invalid_customer_vat_number_ITTRNVEA96M50C352V_0022D.xml,False,forfettario,TD01,33,2026-04-06,Romina Scarponi,RF19,Leonetti Ovadia Componenti S.p.A.,1,0/N2.2,782.12,782.12,,True,invalid_customer_vat_number,INVALID_CUSTOMER_VAT_NUMBER,Customer VAT number (Partita IVA) with wrong check digit
+defective/ERR_invalid_tax_code_ITDSERTR01M06L057V_002EH.xml,False,b2c_private,TD01,FT-2026-0022,2026-01-26,Spedizioni Gallipoli S.r.l.,RF01,Fernanda Pederiva,3,22,1574.98,1574.98,,False,invalid_tax_code,INVALID_CUSTOMER_TAX_CODE,Codice fiscale with wrong check character
+defective/ERR_missing_withholding_ITBBTDRS75T53F205L_0028F.xml,False,professional_withholding,TD01,6/2026,2026-01-13,Dolores Babato,RF01,Gonzaga & Guinizzelli S.n.c.,2,22,3568.87,2983.81,585.06,False,missing_withholding,MISSING_WITHHOLDING_BLOCK,Lines subject to withholding tax but no DatiRitenuta block
+defective/ERR_wrong_document_total_ITTRNVEA96M50C352V_002BC.xml,False,deferred_ddt,TD24,FT-2026-0021,2026-01-03,Distribuzione Imola S.r.l.,RF01,Ristrutturazioni Vecellio di Gabriele Vecellio & C. S.a.s.,6,22,241.28,241.28,,False,wrong_document_total,WRONG_DOCUMENT_TOTAL,ImportoTotaleDocumento differs from the sum of VAT summaries
+defective/ERR_due_date_before_invoice_IT21824880500_00243.xml,False,deferred_ddt,TD24,16/A,2026-06-05,Crespi Alimentari S.r.l.s.,RF01,Nugnes & Grimani S.a.s.,8,10|22|4,4604.02,4604.02,,False,due_date_before_invoice,DUE_DATE_BEFORE_INVOICE,Payment due date before the invoice date
+defective/ERR_invalid_iban_IT87168970512_002GW.xml,False,ordinary_b2b,TD01,32/2026,2026-06-26,Ritacca Chigi Ingrosso S.r.l.,RF01,Logistica Modena S.r.l.s.,1,22,7.93,7.93,,False,invalid_iban,INVALID_IBAN,IBAN with two swapped digits
+defective/ERR_missing_vat_summary_ITPCLMLD81H61C707D_00225.xml,False,ordinary_b2b,TD01,32/B,2026-06-18,Bellocchio Togliatti Food S.r.l.,RF01,Malipiero Servizi S.p.A.,4,10|4,1076.60,1076.60,,False,missing_vat_summary,MISSING_VAT_SUMMARY,Missing VAT summary for one of the rates used
+defective/ERR_missing_stamp_duty_ITLNRSNT97A56A887T_002HP.xml,False,forfettario,TD01,1,2026-01-08,Ilaria Togliatti,RF19,Romano Consulting S.r.l.,1,0/N2.2,3237.50,3237.50,,True,missing_stamp_duty,MISSING_STAMP_DUTY,VAT-exempt amount above €77.47 without stamp duty
+defective/ERR_invalid_document_type_ITLNRSNT97A56A887T_0027B.xml,False,professional_withholding,TD01,9/2026,2026-07-01,Sergius Cociarelli,RF01,Consulting Traetta di Leone Traetta & C. S.a.s.,1,22,665.61,556.49,109.12,False,invalid_document_type,XSD_INVALID,TipoDocumento not allowed by the schema
+defective/ERR_natura_with_vat_rate_ITSFFPFL84P19E131U_002GL.xml,False,forfettario,TD01,10/2026,2026-04-16,Panfilo Saffi,RF19,Sonia Fabrizi,2,0/N2.2,3370.00,3370.00,,True,natura_with_vat_rate,NATURA_WITH_VAT_RATE,Line with both a 22% VAT rate and a Natura code

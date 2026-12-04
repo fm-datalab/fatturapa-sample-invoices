@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>SCRRMN02S61I462P</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>002CM</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>TNWBU03</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>53477870561</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>SCRRMN02S61I462P</CodiceFiscale>
+        <Anagrafica>
+          <Nome>Romina</Nome>
+          <Cognome>Scarponi</Cognome>
+        </Anagrafica>
+        <RegimeFiscale>RF19</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Galileo Galilei</Indirizzo>
+        <NumeroCivico>39</NumeroCivico>
+        <CAP>51031</CAP>
+        <Comune>Agliana</Comune>
+        <Provincia>PT</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>01025060276</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>ORN Costruzioni S.r.l.</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via dell'Industria</Indirizzo>
+        <NumeroCivico>39</NumeroCivico>
+        <CAP>23857</CAP>
+        <Comune>Valgreghentino</Comune>
+        <Provincia>LC</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-03-17</Data>
+        <Numero>29</Numero>
+        <DatiBollo>
+          <BolloVirtuale>SI</BolloVirtuale>
+          <ImportoBollo>2.00</ImportoBollo>
+        </DatiBollo>
+        <ImportoTotaleDocumento>683.68</ImportoTotaleDocumento>
+        <Causale>Il compenso non è soggetto a ritenute d'acconto ai sensi della legge 190/2014 art. 1 comma 67</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <Descrizione>TRADUZIONE FRANCESE &gt; ITALIANO DOCUMENTO TECNICO (A PAROLA) - NERO</Descrizione>
+        <Quantita>6505.00</Quantita>
+        <UnitaMisura>PAROLE</UnitaMisura>
+        <PrezzoUnitario>0.1051</PrezzoUnitario>
+        <PrezzoTotale>683.68</PrezzoTotale>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>0.00</AliquotaIVA>
+        <Natura>N2.2</Natura>
+        <ImponibileImporto>683.68</ImponibileImporto>
+        <Imposta>0.00</Imposta>
+        <RiferimentoNormativo>Operazione in franchigia da IVA ai sensi dell'art. 1, commi 54-89, L. 190/2014 - Regime forfettario</RiferimentoNormativo>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-04-16</DataScadenzaPagamento>
+        <ImportoPagamento>683.68</ImportoPagamento>
+        <IstitutoFinanziario>Crédit Agricole Italia</IstitutoFinanziario>
+        <IBAN>IT62S0623004571784726714751</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

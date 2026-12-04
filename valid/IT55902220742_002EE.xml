@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" versione="FPR12" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>55902220742</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>002EE</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>55902220742</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>Cannizzaro &amp; Sordi S.a.s.</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Corso Trieste</Indirizzo>
+        <NumeroCivico>128</NumeroCivico>
+        <CAP>13024</CAP>
+        <Comune>Cellio con Breia</Comune>
+        <Provincia>VC</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <CodiceFiscale>CRCDRN77H60B923A</CodiceFiscale>
+        <Anagrafica>
+          <Nome>Adriana</Nome>
+          <Cognome>Curci</Cognome>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Giacomo Leopardi</Indirizzo>
+        <NumeroCivico>198</NumeroCivico>
+        <CAP>46047</CAP>
+        <Comune>Porto Mantovano</Comune>
+        <Provincia>MN</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-12-23</Data>
+        <Numero>FT-2026-0021</Numero>
+        <ImportoTotaleDocumento>3426.33</ImportoTotaleDocumento>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>MS-9972-T</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Caffè in grani Lavazza 1 kg</Descrizione>
+        <Quantita>48.37</Quantita>
+        <UnitaMisura>KG</UnitaMisura>
+        <PrezzoUnitario>27.66</PrezzoUnitario>
+        <PrezzoTotale>1337.91</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>JSE-1166-D</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Scaffale metallico 5 ripiani - lotto B46435</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>NR</UnitaMisura>
+        <PrezzoUnitario>157.23</PrezzoUnitario>
+        <PrezzoTotale>157.23</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>3</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>UEA-4449-J</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Caffè in grani Brother 1 kg (rif. offerta n. 200/C)</Descrizione>
+        <Quantita>47.72</Quantita>
+        <UnitaMisura>KG</UnitaMisura>
+        <PrezzoUnitario>21.37</PrezzoUnitario>
+        <PrezzoTotale>1019.78</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>4</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>RP-5345-X</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Caffè in grani Acer 1 kg</Descrizione>
+        <Quantita>18.00</Quantita>
+        <UnitaMisura>KG</UnitaMisura>
+        <PrezzoUnitario>16.12</PrezzoUnitario>
+        <ScontoMaggiorazione>
+          <Tipo>SC</Tipo>
+          <Percentuale>5.00</Percentuale>
+        </ScontoMaggiorazione>
+        <PrezzoTotale>275.65</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>5</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>INTERNO</CodiceTipo>
+          <CodiceValore>MZB-1038-N</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Spese di trasporto (rif. offerta n. 974/25)</Descrizione>
+        <PrezzoUnitario>17.90</PrezzoUnitario>
+        <PrezzoTotale>17.90</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>2808.47</ImponibileImporto>
+        <Imposta>617.86</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <ModalitaPagamento>MP05</ModalitaPagamento>
+        <DataScadenzaPagamento>2026-12-23</DataScadenzaPagamento>
+        <ImportoPagamento>3426.33</ImportoPagamento>
+        <IBAN>IT43T0760178701250299335177</IBAN>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>
