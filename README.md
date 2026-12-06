@@ -11,6 +11,8 @@ All data is **synthetic**: no real person or company. Every valid invoice passes
 > **Need more?** Generate thousands of invoices, choose scenarios and error rates, with a quality report for every batch:
 > 👉 **[Italian E-Invoice Test Data Generator on Apify](https://apify.com/fm_datalab/fatture-elettroniche-test-italia)**
 
+Also on [Hugging Face](https://huggingface.co/datasets/fm-datalab/fatturapa-sample-invoices) · Background and edge cases: [article on DEV](https://dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f)
+
 ## Scenarios
 | Scenario | What it covers | |
 |---|---|---|
